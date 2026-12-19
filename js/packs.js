@@ -5,6 +5,7 @@ export const packs = [
         description: 'These levels are a compilation of Aida`s favorite levels currently on the AALL, that she finds fun and recommends to others.',
         points: 100,
         levels: [
+            'fillerahhlevel',
             'sillyrobochal',
             'bigzacianmaybeclear',
             'insmoina',
