@@ -22,7 +22,6 @@ export const packs = [
         description: 'These levels are a compilation of Aida`s least favorite levels currently on the AALL, that she does NOT find fun and does NOT recommend to others.',
         points: 150,
         levels: [
-            'mccthree',
             'phobosstartpos',
             'idekwhattsis',
             'thefoundexistence',
