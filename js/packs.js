@@ -8,7 +8,6 @@ export const packs = [
             'fillerahhlevel',
             'sillyrobochal',
             'bigzacianmaybeclear',
-            'insmoina',
             'stsbuffed',
             'fallingoftears',
             'coolccdcdcdsbcb',
