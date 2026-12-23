@@ -68,8 +68,8 @@ export const packs = [
     },
     
     {
-        id: 'confusion-trilogy',
-        name: 'The Confusion Trilogy',
+        id: 'unsure-trilogy',
+        name: 'The Unsure Trilogy',
         description: 'All of these levels are made for various people to either maybe or might clear. Hence the name. They were all also right next to eachother on the list at some point.',
         points: 100,
         levels: [
