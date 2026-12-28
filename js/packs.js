@@ -58,6 +58,19 @@ export const packs = [
         ],
     },
 
+        {
+        id: 'robbed-top-ones',
+        name: 'Robbed Top One`s',
+        description: 'This pack consists of levels that were robbed of the top one spot at some point, meaning their initial placement would have landed at top one if the levels around them were placed properly at the time. (right now this pack is literally just all levels that got robbed by IMTP lol)',
+        points: 125,
+        levels: [
+            'bigzacianmaybeclear',
+            'fleamaybeclear',
+            'enc',
+            'stsbuffed',
+        ],
+    },
+
     {
         id: 'og-spam-trilogy',
         name: 'The OG Spam Trilogy',
@@ -79,18 +92,6 @@ export const packs = [
             'mccthree',
             'tims',
             'straitmemorybs',
-        ],
-    },
-    
-    {
-        id: 'unsure-trilogy',
-        name: 'The Unsure Trilogy',
-        description: 'All of these levels are made for various people to either maybe or might clear. Hence the name. They were all also right next to eachother on the list at some point.',
-        points: 100,
-        levels: [
-            'bigzacianmaybeclear',
-            'fleamaybeclear',
-            'kahtanahmightclear',
         ],
     },
 
