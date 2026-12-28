@@ -84,14 +84,16 @@ export const packs = [
     },
 
     {
-        id: 'post-imtp-top-ones',
-        name: 'The Post IMTP Era Top Ones',
-        description: 'These levels are the first 3 top ones after the I Murdered Tidal Poop Era, about 2 days to 2 months after the AALL got recoded and Aida decided all repetitive levels will not be considered list worthy anymore, dethroning IMTPs 5 month false reign as top one.',
+        id: 'choking-hazards',
+        name: 'Choking Hazards',
+        description: 'These levels are known to have the worst chokepoints on the AALL, or known to be extremely ending carried (aka having bad chokepoints)',
         points: 200,
         levels: [
-            'mccthree',
-            'tims',
-            'straitmemorybs',
+            'fillerahhlevel',
+            'unnamedeighteen',
+            'sillyrobochal',
+            'uwuchal',
+            'epilepseywarning',
         ],
     },
 
