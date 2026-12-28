@@ -3,7 +3,7 @@ export const packs = [
         id: 'aida-top-picks',
         name: 'Aida`s Top Picks',
         description: 'These levels are a compilation of Aida`s favorite levels currently on the AALL, that she finds fun and recommends to others.',
-        points: 100,
+        points: 170,
         levels: [
             'fillerahhlevel',
             'sillyrobochal',
@@ -20,7 +20,7 @@ export const packs = [
         id: 'aida-bottom-picks',
         name: 'Aida`s Bottom Picks',
         description: 'These levels are a compilation of Aida`s least favorite levels currently on the AALL, that she does NOT find fun and does NOT recommend to others.',
-        points: 150,
+        points: 100,
         levels: [
             'phobosstartpos',
             'idekwhattsis',
@@ -47,7 +47,7 @@ export const packs = [
         id: 'oomfs-pack',
         name: 'OOMFs Pack',
         description: 'This pack consists of all of the levels with one of Aida`s friend`s names in it, such as "Erovisa Never Clear" and "Kahtanah Might Clear". This is the first pack to ever have its name be decided by a poll, the winner being ImaMeatballEXE`s name.',
-        points: 250,
+        points: 200,
         levels: [
             'mccthree',
             'bigzacianmaybeclear',
@@ -62,7 +62,7 @@ export const packs = [
         id: 'robbed-top-ones',
         name: 'Robbed Top One`s',
         description: 'This pack consists of levels that were robbed of the top one spot at some point, meaning their initial placement would have landed at top one if the levels around them were placed properly at the time. (right now this pack is literally just all levels that got robbed by IMTP lol)',
-        points: 125,
+        points: 150,
         levels: [
             'bigzacianmaybeclear',
             'fleamaybeclear',
@@ -75,7 +75,7 @@ export const packs = [
         id: 'og-spam-trilogy',
         name: 'The OG Spam Trilogy',
         description: 'The first 3 spam challenges on the AALL, at some point lining up at #5, #6, and #7 respectively. Today even though the rankings might say otherwise, these are some of the most impactful levels to the AALL and were some of the levels that inspired the ideas for Packs in the first place.',
-        points: 100,
+        points: 120,
         levels: [
             'idekwhattsis',
             'wavespamdog',
@@ -87,7 +87,7 @@ export const packs = [
         id: 'post-imtp-top-ones',
         name: 'The Post IMTP Era Top Ones',
         description: 'These levels are the first 3 top ones after the I Murdered Tidal Poop Era, about 2 days to 2 months after the AALL got recoded and Aida decided all repetitive levels will not be considered list worthy anymore, dethroning IMTPs 5 month false reign as top one.',
-        points: 100,
+        points: 200,
         levels: [
             'mccthree',
             'tims',
@@ -99,7 +99,7 @@ export const packs = [
         id: 'fallen-rulers',
         name: 'The Fallen Rulers',
         description: 'These levels consist of old iconic top 1`s, hence the name, The Fallen Rulers. Even though these levels sit nowhere near the top 1 spot today, they all remain as some of the most historically important AALL levels to date.',
-        points: 75,
+        points: 100,
         levels: [
             'enc',
             'uwuchal',
@@ -125,7 +125,7 @@ export const packs = [
         id: 'silly-ahh-levels',
         name: 'Silly Ahh Levels',
         description: 'These levels are all just silly. Nothing else to it really. :3',
-        points: 75,
+        points: 100,
         levels: [
             'sillyrobochal',
             'uwuchal',
@@ -156,8 +156,8 @@ export const packs = [
             'illverifythatlate',
             'aidaissosmart',
             'totalballsvfour',
-            'sfii',
             'ballsv2total',
+            'sfii',
         ],
     },
 ];
