@@ -42,6 +42,21 @@ export const packs = [
             'fillerahhlevel',
         ],
     },
+    
+    {
+        id: 'oomfs-pack',
+        name: 'OOMFs Pack',
+        description: 'This pack consists of all of the levels with one of Aida`s friend`s names in it, such as "Erovisa Never Clear" and "Kahtanah Might Clear". This is the first pack to ever have its name be decided by a poll, the winner being ImaMeatballEXE`s name.',
+        points: 100,
+        levels: [
+            'mccthree',
+            'bigzacianmaybeclear',
+            'kahtanahmightclear',
+            'fleamaybeclear',
+            'enc',
+            'aaidamaybeclear',
+        ],
+    },
 
     {
         id: 'og-spam-trilogy',
