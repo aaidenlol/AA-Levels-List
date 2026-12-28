@@ -35,7 +35,7 @@ export const packs = [
         id: 'mtf-trilogy',
         name: 'The MTF Trilogy',
         description: 'Currently being the top 3 hardest levels on the AALL, the first letters of each level spell out the phrase MTF, which is relevant due to Aida being trans MTF. The levels lined up like this due to pure coincidence and nothing intentional, which makes it even crazier.',
-        points: 150,
+        points: 250,
         levels: [
             'mccthree',
             'tims',
@@ -47,7 +47,7 @@ export const packs = [
         id: 'oomfs-pack',
         name: 'OOMFs Pack',
         description: 'This pack consists of all of the levels with one of Aida`s friend`s names in it, such as "Erovisa Never Clear" and "Kahtanah Might Clear". This is the first pack to ever have its name be decided by a poll, the winner being ImaMeatballEXE`s name.',
-        points: 100,
+        points: 250,
         levels: [
             'mccthree',
             'bigzacianmaybeclear',
