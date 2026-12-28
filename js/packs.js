@@ -67,7 +67,7 @@ export const packs = [
             'bigzacianmaybeclear',
             'fleamaybeclear',
             'enc',
-            'uwuchal",
+            'uwuchal',
             'stsbuffed',
         ],
     },
