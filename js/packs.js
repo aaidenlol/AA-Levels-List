@@ -61,7 +61,7 @@ export const packs = [
         {
         id: 'robbed-top-ones',
         name: 'Robbed Top One`s',
-        description: 'This pack consists of levels that should have initially been placed at the top one spot, but never got to see it due to the level above it at the time being considered either NLW or easier than it now. (right now this pack is literally just all levels that got robbed by IMTP lol)',
+        description: 'This pack consists of levels that should have initially been placed at the top one spot, but never got to see it due to the level(s) above them at the time being considered either NLW or easier than them now. (right now this pack is literally just all levels that got robbed by IMTP lol)',
         points: 150,
         levels: [
             'bigzacianmaybeclear',
